@@ -1,0 +1,1014 @@
+{
+  "chi2": [
+    {
+      "gamma": 4,
+      "n": 100000,
+      "broken": false,
+      "seed": 6304,
+      "chi2": 23.276299999999985,
+      "dof": 26,
+      "p_value": 0.6172729915920392,
+      "min_expected": 500.0000000000001,
+      "seconds": 51.49484920501709,
+      "table": [
+        {
+          "seq": [
+            0,
+            0,
+            0
+          ],
+          "target_prob": 0.18,
+          "empirical": 0.1808
+        },
+        {
+          "seq": [
+            0,
+            0,
+            1
+          ],
+          "target_prob": 0.09,
+          "empirical": 0.09021
+        },
+        {
+          "seq": [
+            0,
+            0,
+            2
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02974
+        },
+        {
+          "seq": [
+            0,
+            1,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02968
+        },
+        {
+          "seq": [
+            0,
+            1,
+            1
+          ],
+          "target_prob": 0.075,
+          "empirical": 0.07453
+        },
+        {
+          "seq": [
+            0,
+            1,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04493
+        },
+        {
+          "seq": [
+            0,
+            2,
+            0
+          ],
+          "target_prob": 0.0125,
+          "empirical": 0.01257
+        },
+        {
+          "seq": [
+            0,
+            2,
+            1
+          ],
+          "target_prob": 0.0125,
+          "empirical": 0.01209
+        },
+        {
+          "seq": [
+            0,
+            2,
+            2
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02574
+        },
+        {
+          "seq": [
+            1,
+            0,
+            0
+          ],
+          "target_prob": 0.036,
+          "empirical": 0.03603
+        },
+        {
+          "seq": [
+            1,
+            0,
+            1
+          ],
+          "target_prob": 0.018,
+          "empirical": 0.01788
+        },
+        {
+          "seq": [
+            1,
+            0,
+            2
+          ],
+          "target_prob": 0.006,
+          "empirical": 0.00591
+        },
+        {
+          "seq": [
+            1,
+            1,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02978
+        },
+        {
+          "seq": [
+            1,
+            1,
+            1
+          ],
+          "target_prob": 0.075,
+          "empirical": 0.07484
+        },
+        {
+          "seq": [
+            1,
+            1,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04458
+        },
+        {
+          "seq": [
+            1,
+            2,
+            0
+          ],
+          "target_prob": 0.0225,
+          "empirical": 0.02177
+        },
+        {
+          "seq": [
+            1,
+            2,
+            1
+          ],
+          "target_prob": 0.0225,
+          "empirical": 0.02269
+        },
+        {
+          "seq": [
+            1,
+            2,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04665
+        },
+        {
+          "seq": [
+            2,
+            0,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.0304
+        },
+        {
+          "seq": [
+            2,
+            0,
+            1
+          ],
+          "target_prob": 0.015,
+          "empirical": 0.01436
+        },
+        {
+          "seq": [
+            2,
+            0,
+            2
+          ],
+          "target_prob": 0.005000000000000001,
+          "empirical": 0.00505
+        },
+        {
+          "seq": [
+            2,
+            1,
+            0
+          ],
+          "target_prob": 0.010000000000000002,
+          "empirical": 0.0102
+        },
+        {
+          "seq": [
+            2,
+            1,
+            1
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02394
+        },
+        {
+          "seq": [
+            2,
+            1,
+            2
+          ],
+          "target_prob": 0.015,
+          "empirical": 0.0153
+        },
+        {
+          "seq": [
+            2,
+            2,
+            0
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02507
+        },
+        {
+          "seq": [
+            2,
+            2,
+            1
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02523
+        },
+        {
+          "seq": [
+            2,
+            2,
+            2
+          ],
+          "target_prob": 0.05,
+          "empirical": 0.05003
+        }
+      ],
+      "rejected_at_0.01": false
+    },
+    {
+      "gamma": 2,
+      "n": 100000,
+      "broken": false,
+      "seed": 6304,
+      "chi2": 23.276299999999985,
+      "dof": 26,
+      "p_value": 0.6172729915920392,
+      "min_expected": 500.0000000000001,
+      "seconds": 51.705413818359375,
+      "table": [
+        {
+          "seq": [
+            0,
+            0,
+            0
+          ],
+          "target_prob": 0.18,
+          "empirical": 0.1808
+        },
+        {
+          "seq": [
+            0,
+            0,
+            1
+          ],
+          "target_prob": 0.09,
+          "empirical": 0.09021
+        },
+        {
+          "seq": [
+            0,
+            0,
+            2
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02974
+        },
+        {
+          "seq": [
+            0,
+            1,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02968
+        },
+        {
+          "seq": [
+            0,
+            1,
+            1
+          ],
+          "target_prob": 0.075,
+          "empirical": 0.07453
+        },
+        {
+          "seq": [
+            0,
+            1,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04493
+        },
+        {
+          "seq": [
+            0,
+            2,
+            0
+          ],
+          "target_prob": 0.0125,
+          "empirical": 0.01257
+        },
+        {
+          "seq": [
+            0,
+            2,
+            1
+          ],
+          "target_prob": 0.0125,
+          "empirical": 0.01209
+        },
+        {
+          "seq": [
+            0,
+            2,
+            2
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02574
+        },
+        {
+          "seq": [
+            1,
+            0,
+            0
+          ],
+          "target_prob": 0.036,
+          "empirical": 0.03603
+        },
+        {
+          "seq": [
+            1,
+            0,
+            1
+          ],
+          "target_prob": 0.018,
+          "empirical": 0.01788
+        },
+        {
+          "seq": [
+            1,
+            0,
+            2
+          ],
+          "target_prob": 0.006,
+          "empirical": 0.00591
+        },
+        {
+          "seq": [
+            1,
+            1,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02978
+        },
+        {
+          "seq": [
+            1,
+            1,
+            1
+          ],
+          "target_prob": 0.075,
+          "empirical": 0.07484
+        },
+        {
+          "seq": [
+            1,
+            1,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04458
+        },
+        {
+          "seq": [
+            1,
+            2,
+            0
+          ],
+          "target_prob": 0.0225,
+          "empirical": 0.02177
+        },
+        {
+          "seq": [
+            1,
+            2,
+            1
+          ],
+          "target_prob": 0.0225,
+          "empirical": 0.02269
+        },
+        {
+          "seq": [
+            1,
+            2,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04665
+        },
+        {
+          "seq": [
+            2,
+            0,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.0304
+        },
+        {
+          "seq": [
+            2,
+            0,
+            1
+          ],
+          "target_prob": 0.015,
+          "empirical": 0.01436
+        },
+        {
+          "seq": [
+            2,
+            0,
+            2
+          ],
+          "target_prob": 0.005000000000000001,
+          "empirical": 0.00505
+        },
+        {
+          "seq": [
+            2,
+            1,
+            0
+          ],
+          "target_prob": 0.010000000000000002,
+          "empirical": 0.0102
+        },
+        {
+          "seq": [
+            2,
+            1,
+            1
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02394
+        },
+        {
+          "seq": [
+            2,
+            1,
+            2
+          ],
+          "target_prob": 0.015,
+          "empirical": 0.0153
+        },
+        {
+          "seq": [
+            2,
+            2,
+            0
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02507
+        },
+        {
+          "seq": [
+            2,
+            2,
+            1
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02523
+        },
+        {
+          "seq": [
+            2,
+            2,
+            2
+          ],
+          "target_prob": 0.05,
+          "empirical": 0.05003
+        }
+      ],
+      "rejected_at_0.01": false
+    },
+    {
+      "gamma": 4,
+      "n": 100000,
+      "broken": true,
+      "seed": 6304,
+      "chi2": 16491.941855555553,
+      "dof": 26,
+      "p_value": 0.0,
+      "min_expected": 500.0000000000001,
+      "seconds": 50.39783072471619,
+      "table": [
+        {
+          "seq": [
+            0,
+            0,
+            0
+          ],
+          "target_prob": 0.18,
+          "empirical": 0.09358
+        },
+        {
+          "seq": [
+            0,
+            0,
+            1
+          ],
+          "target_prob": 0.09,
+          "empirical": 0.04503
+        },
+        {
+          "seq": [
+            0,
+            0,
+            2
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.01471
+        },
+        {
+          "seq": [
+            0,
+            1,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.02978
+        },
+        {
+          "seq": [
+            0,
+            1,
+            1
+          ],
+          "target_prob": 0.075,
+          "empirical": 0.07365
+        },
+        {
+          "seq": [
+            0,
+            1,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04355
+        },
+        {
+          "seq": [
+            0,
+            2,
+            0
+          ],
+          "target_prob": 0.0125,
+          "empirical": 0.01261
+        },
+        {
+          "seq": [
+            0,
+            2,
+            1
+          ],
+          "target_prob": 0.0125,
+          "empirical": 0.0128
+        },
+        {
+          "seq": [
+            0,
+            2,
+            2
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.0248
+        },
+        {
+          "seq": [
+            1,
+            0,
+            0
+          ],
+          "target_prob": 0.036,
+          "empirical": 0.06431
+        },
+        {
+          "seq": [
+            1,
+            0,
+            1
+          ],
+          "target_prob": 0.018,
+          "empirical": 0.03301
+        },
+        {
+          "seq": [
+            1,
+            0,
+            2
+          ],
+          "target_prob": 0.006,
+          "empirical": 0.01129
+        },
+        {
+          "seq": [
+            1,
+            1,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.03078
+        },
+        {
+          "seq": [
+            1,
+            1,
+            1
+          ],
+          "target_prob": 0.075,
+          "empirical": 0.07975
+        },
+        {
+          "seq": [
+            1,
+            1,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.04658
+        },
+        {
+          "seq": [
+            1,
+            2,
+            0
+          ],
+          "target_prob": 0.0225,
+          "empirical": 0.03194
+        },
+        {
+          "seq": [
+            1,
+            2,
+            1
+          ],
+          "target_prob": 0.0225,
+          "empirical": 0.03128
+        },
+        {
+          "seq": [
+            1,
+            2,
+            2
+          ],
+          "target_prob": 0.045,
+          "empirical": 0.06327
+        },
+        {
+          "seq": [
+            2,
+            0,
+            0
+          ],
+          "target_prob": 0.03,
+          "empirical": 0.03359
+        },
+        {
+          "seq": [
+            2,
+            0,
+            1
+          ],
+          "target_prob": 0.015,
+          "empirical": 0.01598
+        },
+        {
+          "seq": [
+            2,
+            0,
+            2
+          ],
+          "target_prob": 0.005000000000000001,
+          "empirical": 0.00552
+        },
+        {
+          "seq": [
+            2,
+            1,
+            0
+          ],
+          "target_prob": 0.010000000000000002,
+          "empirical": 0.01834
+        },
+        {
+          "seq": [
+            2,
+            1,
+            1
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.04681
+        },
+        {
+          "seq": [
+            2,
+            1,
+            2
+          ],
+          "target_prob": 0.015,
+          "empirical": 0.02789
+        },
+        {
+          "seq": [
+            2,
+            2,
+            0
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.02779
+        },
+        {
+          "seq": [
+            2,
+            2,
+            1
+          ],
+          "target_prob": 0.025,
+          "empirical": 0.027
+        },
+        {
+          "seq": [
+            2,
+            2,
+            2
+          ],
+          "target_prob": 0.05,
+          "empirical": 0.05436
+        }
+      ],
+      "rejected_at_0.01": true
+    }
+  ],
+  "chi2_eos": {
+    "gamma": 4,
+    "n": 100000,
+    "broken": false,
+    "seed": 6305,
+    "chi2": 12.431472222222213,
+    "dof": 14,
+    "p_value": 0.5716945317054798,
+    "min_expected": 600.0,
+    "seconds": 48.15282845497131,
+    "table": [
+      {
+        "seq": [
+          0,
+          0,
+          0
+        ],
+        "target_prob": 0.18,
+        "empirical": 0.18018
+      },
+      {
+        "seq": [
+          0,
+          0,
+          1
+        ],
+        "target_prob": 0.09,
+        "empirical": 0.09093
+      },
+      {
+        "seq": [
+          0,
+          0,
+          2
+        ],
+        "target_prob": 0.03,
+        "empirical": 0.03082
+      },
+      {
+        "seq": [
+          0,
+          1,
+          0
+        ],
+        "target_prob": 0.03,
+        "empirical": 0.02998
+      },
+      {
+        "seq": [
+          0,
+          1,
+          1
+        ],
+        "target_prob": 0.075,
+        "empirical": 0.07569
+      },
+      {
+        "seq": [
+          0,
+          1,
+          2
+        ],
+        "target_prob": 0.045,
+        "empirical": 0.04417
+      },
+      {
+        "seq": [
+          0,
+          2
+        ],
+        "target_prob": 0.05,
+        "empirical": 0.04978
+      },
+      {
+        "seq": [
+          1,
+          0,
+          0
+        ],
+        "target_prob": 0.036,
+        "empirical": 0.0357
+      },
+      {
+        "seq": [
+          1,
+          0,
+          1
+        ],
+        "target_prob": 0.018,
+        "empirical": 0.01793
+      },
+      {
+        "seq": [
+          1,
+          0,
+          2
+        ],
+        "target_prob": 0.006,
+        "empirical": 0.00583
+      },
+      {
+        "seq": [
+          1,
+          1,
+          0
+        ],
+        "target_prob": 0.03,
+        "empirical": 0.03092
+      },
+      {
+        "seq": [
+          1,
+          1,
+          1
+        ],
+        "target_prob": 0.075,
+        "empirical": 0.07362
+      },
+      {
+        "seq": [
+          1,
+          1,
+          2
+        ],
+        "target_prob": 0.045,
+        "empirical": 0.04443
+      },
+      {
+        "seq": [
+          1,
+          2
+        ],
+        "target_prob": 0.09,
+        "empirical": 0.08975
+      },
+      {
+        "seq": [
+          2
+        ],
+        "target_prob": 0.2,
+        "empirical": 0.20027
+      }
+    ],
+    "rejected_at_0.01": false
+  },
+  "unit_tests": {
+    "bonus_all_accepted": true,
+    "bonus_every_round": true,
+    "truncation_exact_length": true,
+    "short_rounds_used": true,
+    "gamma1_length": true,
+    "gamma1_target_cache_content": true,
+    "gamma1_draft_cache_content": true,
+    "gamma2_length": true,
+    "gamma2_target_cache_content": true,
+    "gamma2_draft_cache_content": true,
+    "gamma3_length": true,
+    "gamma3_target_cache_content": true,
+    "gamma3_draft_cache_content": true,
+    "gamma5_length": true,
+    "gamma5_target_cache_content": true,
+    "gamma5_draft_cache_content": true,
+    "gamma8_length": true,
+    "gamma8_target_cache_content": true,
+    "gamma8_draft_cache_content": true,
+    "eos_stops_and_truncates": true,
+    "all_pass": true
+  },
+  "pass": true,
+  "real_models": {
+    "vocab_target": 151936,
+    "vocab_draft": 151936,
+    "tokenizer_agree": true,
+    "chat_template_agree": true,
+    "rows": [
+      {
+        "id": "GSM8K-0000",
+        "split_prefill_max_abs": 0.03515625,
+        "gamma2_cache_rows_max_tv": 0.004859790671616793,
+        "gamma2_cache_rows_mean_tv": 0.0014966403832659125,
+        "gamma2_n_tokens": 48,
+        "gamma4_cache_rows_max_tv": 0.004574911203235388,
+        "gamma4_cache_rows_mean_tv": 0.000676352996379137,
+        "gamma4_n_tokens": 48
+      },
+      {
+        "id": "GSM8K-0001",
+        "split_prefill_max_abs": 0.02880859375,
+        "gamma2_cache_rows_max_tv": 0.0039206198416650295,
+        "gamma2_cache_rows_mean_tv": 0.0004693876253440976,
+        "gamma2_n_tokens": 48,
+        "gamma4_cache_rows_max_tv": 0.003946841228753328,
+        "gamma4_cache_rows_mean_tv": 0.0007260733400471509,
+        "gamma4_n_tokens": 48
+      },
+      {
+        "id": "GSM8K-0002",
+        "split_prefill_max_abs": 0.03515625,
+        "gamma2_cache_rows_max_tv": 0.005881603807210922,
+        "gamma2_cache_rows_mean_tv": 0.0009953429689630866,
+        "gamma2_n_tokens": 48,
+        "gamma4_cache_rows_max_tv": 0.007676150184124708,
+        "gamma4_cache_rows_mean_tv": 0.0008679103921167552,
+        "gamma4_n_tokens": 48
+      },
+      {
+        "id": "SHORT-familiar-0000",
+        "split_prefill_max_abs": 0.03125,
+        "gamma2_cache_rows_max_tv": 1.849338150350377e-05,
+        "gamma2_cache_rows_mean_tv": 9.535669960314408e-06,
+        "gamma2_n_tokens": 2,
+        "gamma4_cache_rows_max_tv": 8.840434929879848e-06,
+        "gamma4_cache_rows_mean_tv": 4.709196218755096e-06,
+        "gamma4_n_tokens": 2
+      },
+      {
+        "id": "SHORT-familiar-0001",
+        "split_prefill_max_abs": 0.029296875,
+        "gamma2_cache_rows_max_tv": 0.005219190381467342,
+        "gamma2_cache_rows_mean_tv": 0.0011055688373744488,
+        "gamma2_n_tokens": 37,
+        "gamma4_cache_rows_max_tv": 0.004156817682087421,
+        "gamma4_cache_rows_mean_tv": 0.0007844772771932185,
+        "gamma4_n_tokens": 30
+      },
+      {
+        "id": "SHORT-familiar-0002",
+        "split_prefill_max_abs": 0.0234375,
+        "gamma2_cache_rows_max_tv": 0.008692346513271332,
+        "gamma2_cache_rows_mean_tv": 0.0015620378544554114,
+        "gamma2_n_tokens": 48,
+        "gamma4_cache_rows_max_tv": 0.006487242411822081,
+        "gamma4_cache_rows_mean_tv": 0.0012315259082242846,
+        "gamma4_n_tokens": 48
+      }
+    ],
+    "max_split_prefill_abs": 0.03515625,
+    "max_cache_rows_tv": 0.008692346513271332
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "finished": "2026-11-22 18:35:59",
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "huggingface_hub": "0.36.2",
+    "peft": "0.17.1",
+    "datasets": "4.8.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "cuda_available": true,
+    "cuda": "13.0",
+    "device": "NVIDIA L4",
+    "capability": "8.9",
+    "cudnn": 92800,
+    "sdpa_flags": {
+      "flash": true,
+      "mem_efficient": true,
+      "math": true,
+      "cudnn": true
+    }
+  }
+}

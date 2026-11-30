@@ -1,0 +1,1514 @@
+[
+  {
+    "block": 0,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 1,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 2,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 3,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 4,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 5,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 6,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 7,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 8,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 9,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 10,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 11,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 12,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 13,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 14,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 15,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 16,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 17,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 18,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 19,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 20,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 21,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 22,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 23,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 24,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 25,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 26,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  },
+  {
+    "block": 27,
+    "quant": {
+      "q_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "k_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "v_proj": {
+        "bits": 3,
+        "codes": 147456,
+        "zeros": 1152,
+        "scales": 6144,
+        "total": 154752
+      },
+      "o_proj": {
+        "bits": 3,
+        "codes": 884736,
+        "zeros": 6912,
+        "scales": 36864,
+        "total": 928512
+      },
+      "gate_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "up_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      },
+      "down_proj": {
+        "bits": 3,
+        "codes": 5160960,
+        "zeros": 40320,
+        "scales": 215040,
+        "total": 5416320
+      }
+    }
+  }
+]

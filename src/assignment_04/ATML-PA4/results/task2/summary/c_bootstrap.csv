@@ -1,0 +1,11 @@
+a,b,metric,diff,lo,hi,n_prompts,n_resamples
+evict_question_aware,evict_sink_recent,exact_match (pp),66.66666666666666,59.44444444444444,73.33333333333333,180,10000
+evict_question_aware,evict_sink_recent,answer_nll_mean,-1.832106826904755,-2.022934560733691,-1.6324766107556041,180,10000
+int4_channel_k,int4_token,exact_match (pp),100.0,100.0,100.0,180,10000
+int4_channel_k,int4_token,answer_nll_mean,-4.41404320128414,-4.5474255700288815,-4.28323908794208,180,10000
+hybrid_fp16_int2,evict_question_aware,exact_match (pp),-1.1111111111111112,-2.7777777777777777,0.0,180,10000
+hybrid_fp16_int2,evict_question_aware,answer_nll_mean,0.007210997976926592,0.0021864029161032606,0.014580060539220637,180,10000
+hybrid_fp16_int2,int4_channel_k,exact_match (pp),-1.1111111111111112,-2.7777777777777777,0.0,180,10000
+hybrid_fp16_int2,int4_channel_k,answer_nll_mean,0.006487780705730175,0.0014610732833880825,0.013795634305883545,180,10000
+int4_channel_k,evict_question_aware,exact_match (pp),0.0,0.0,0.0,180,10000
+int4_channel_k,evict_question_aware,answer_nll_mean,0.0007232172711964166,0.0004443356644090575,0.001047839790780421,180,10000

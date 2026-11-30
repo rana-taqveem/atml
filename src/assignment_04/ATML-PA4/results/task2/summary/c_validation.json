@@ -1,0 +1,93 @@
+{
+  "all_finite": true,
+  "all_full_retention_equal": true,
+  "max_split_vs_full_abs": 0.291015625,
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.float16",
+    "attn_implementation": "sdpa",
+    "n_params": 1543714304,
+    "n_params_unique": 1543714304
+  },
+  "cases": [
+    {
+      "id": "KV-2048-start-0-00",
+      "Lc": 2633,
+      "L": 2667,
+      "boundary_exact": true,
+      "split_vs_full_max_abs": 0.083984375,
+      "split_vs_full_kl_max": 0.00022976406035013497,
+      "split_argmax_agree": 1.0,
+      "finite": true,
+      "full_retention_tokens_equal": true,
+      "rope_evicted_vs_masked_full_max_abs": 0.12890625,
+      "rope_evicted_vs_masked_full_argmax_agree": 1.0
+    },
+    {
+      "id": "KV-2048-middle-0-00",
+      "Lc": 2642,
+      "L": 2676,
+      "boundary_exact": true,
+      "split_vs_full_max_abs": 0.125,
+      "split_vs_full_kl_max": 0.0003621511277742684,
+      "split_argmax_agree": 1.0,
+      "finite": true,
+      "full_retention_tokens_equal": true,
+      "rope_evicted_vs_masked_full_max_abs": 0.109375,
+      "rope_evicted_vs_masked_full_argmax_agree": 1.0
+    },
+    {
+      "id": "KV-2048-end-0-00",
+      "Lc": 2638,
+      "L": 2671,
+      "boundary_exact": true,
+      "split_vs_full_max_abs": 0.08984375,
+      "split_vs_full_kl_max": 9.203277295455337e-05,
+      "split_argmax_agree": 1.0,
+      "finite": true,
+      "full_retention_tokens_equal": true,
+      "rope_evicted_vs_masked_full_max_abs": 0.09765625,
+      "rope_evicted_vs_masked_full_argmax_agree": 1.0
+    },
+    {
+      "id": "KV-4096-start-0-00",
+      "Lc": 5217,
+      "L": 5251,
+      "boundary_exact": true,
+      "split_vs_full_max_abs": 0.236328125,
+      "split_vs_full_kl_max": 0.0013770703226327896,
+      "split_argmax_agree": 1.0,
+      "finite": true,
+      "full_retention_tokens_equal": true,
+      "rope_evicted_vs_masked_full_max_abs": 0.2470703125,
+      "rope_evicted_vs_masked_full_argmax_agree": 1.0
+    },
+    {
+      "id": "KV-4096-middle-0-00",
+      "Lc": 5212,
+      "L": 5246,
+      "boundary_exact": true,
+      "split_vs_full_max_abs": 0.162109375,
+      "split_vs_full_kl_max": 0.00013724318705499172,
+      "split_argmax_agree": 1.0,
+      "finite": true,
+      "full_retention_tokens_equal": true,
+      "rope_evicted_vs_masked_full_max_abs": 0.17578125,
+      "rope_evicted_vs_masked_full_argmax_agree": 1.0
+    },
+    {
+      "id": "KV-4096-end-0-00",
+      "Lc": 5233,
+      "L": 5266,
+      "boundary_exact": true,
+      "split_vs_full_max_abs": 0.291015625,
+      "split_vs_full_kl_max": 0.0006845574826002121,
+      "split_argmax_agree": 0.9696969985961914,
+      "finite": true,
+      "full_retention_tokens_equal": true,
+      "rope_evicted_vs_masked_full_max_abs": 0.23828125,
+      "rope_evicted_vs_masked_full_argmax_agree": 1.0
+    }
+  ]
+}

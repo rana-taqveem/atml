@@ -1,0 +1,1122 @@
+[
+  {
+    "block": 0,
+    "prune": {
+      "q_proj": {
+        "zeros": 248075,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8133104907789983
+      },
+      "k_proj": {
+        "zeros": 41346,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8097760363759493
+      },
+      "v_proj": {
+        "zeros": 41346,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8151211725438978
+      },
+      "o_proj": {
+        "zeros": 248075,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.7480237831301018
+      },
+      "gate_proj": {
+        "zeros": 1447105,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9068747602972832
+      },
+      "up_proj": {
+        "zeros": 1447105,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8983784867027618
+      },
+      "down_proj": {
+        "zeros": 1447105,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8900950518448904
+      }
+    }
+  },
+  {
+    "block": 1,
+    "prune": {
+      "q_proj": {
+        "zeros": 1215417,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.91862463664734
+      },
+      "k_proj": {
+        "zeros": 202569,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9208171042953265
+      },
+      "v_proj": {
+        "zeros": 202569,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9189560100508962
+      },
+      "o_proj": {
+        "zeros": 1215417,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8137964171967317
+      },
+      "gate_proj": {
+        "zeros": 7089930,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9481233242077143
+      },
+      "up_proj": {
+        "zeros": 7089930,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9406805144761655
+      },
+      "down_proj": {
+        "zeros": 7089930,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8175691438420407
+      }
+    }
+  },
+  {
+    "block": 2,
+    "prune": {
+      "q_proj": {
+        "zeros": 953204,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9163012324748951
+      },
+      "k_proj": {
+        "zeros": 158867,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9172263591557718
+      },
+      "v_proj": {
+        "zeros": 158867,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9119892740468443
+      },
+      "o_proj": {
+        "zeros": 953204,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8785642947364887
+      },
+      "gate_proj": {
+        "zeros": 5560356,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9301812689691091
+      },
+      "up_proj": {
+        "zeros": 5560356,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9146356816002429
+      },
+      "down_proj": {
+        "zeros": 5560356,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.7940901625723245
+      }
+    }
+  },
+  {
+    "block": 3,
+    "prune": {
+      "q_proj": {
+        "zeros": 1484525,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9146258904363349
+      },
+      "k_proj": {
+        "zeros": 247421,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9185639052465231
+      },
+      "v_proj": {
+        "zeros": 247421,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.915391175365066
+      },
+      "o_proj": {
+        "zeros": 1484525,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9001337128037588
+      },
+      "gate_proj": {
+        "zeros": 8659728,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.944900694340515
+      },
+      "up_proj": {
+        "zeros": 8659728,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9396058398139064
+      },
+      "down_proj": {
+        "zeros": 8659728,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.851523396577814
+      }
+    }
+  },
+  {
+    "block": 4,
+    "prune": {
+      "q_proj": {
+        "zeros": 2001978,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9380707480301982
+      },
+      "k_proj": {
+        "zeros": 333663,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9393489838549675
+      },
+      "v_proj": {
+        "zeros": 333663,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.942777592960562
+      },
+      "o_proj": {
+        "zeros": 2001978,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9432651108054134
+      },
+      "gate_proj": {
+        "zeros": 11678205,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.963751621075328
+      },
+      "up_proj": {
+        "zeros": 11678205,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9657923456558606
+      },
+      "down_proj": {
+        "zeros": 11678205,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9374919347622345
+      }
+    }
+  },
+  {
+    "block": 5,
+    "prune": {
+      "q_proj": {
+        "zeros": 1858713,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9252482766301199
+      },
+      "k_proj": {
+        "zeros": 309785,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.928421324466969
+      },
+      "v_proj": {
+        "zeros": 309785,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9353293413173652
+      },
+      "o_proj": {
+        "zeros": 1858713,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.911609807431271
+      },
+      "gate_proj": {
+        "zeros": 10842490,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9660666507416654
+      },
+      "up_proj": {
+        "zeros": 10842490,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.966142555815131
+      },
+      "down_proj": {
+        "zeros": 10842490,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9127427371387937
+      }
+    }
+  },
+  {
+    "block": 6,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9272734344535409
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9285171466696984
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9360567745950442
+      },
+      "o_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9363539080942375
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9697210060782125
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9719054491913953
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9600006018032213
+      }
+    }
+  },
+  {
+    "block": 7,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9372789096649948
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9393119790326537
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9416307138112819
+      },
+      "o_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9246166105349451
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9693022228422619
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9713355312828257
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9531714174927783
+      }
+    }
+  },
+  {
+    "block": 8,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9398025931957782
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9406254300879024
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9449188293231688
+      },
+      "o_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9306966882450501
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9727457511324843
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9746256168483018
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9546902012758228
+      }
+    }
+  },
+  {
+    "block": 9,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9449776154606409
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9476654080674018
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9478927936714996
+      },
+      "o_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9276753488826679
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9695939777278099
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9712797106147146
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9518187279794731
+      }
+    }
+  },
+  {
+    "block": 10,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9545946398776903
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9562492146220911
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9658083857417259
+      },
+      "o_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9158014203635979
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9571175882462359
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9584227489824054
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9393420820476628
+      }
+    }
+  },
+  {
+    "block": 11,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9456737352411138
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.946465649814202
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9501816092916938
+      },
+      "o_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.922262967724177
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9493762959285277
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.950709580707283
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9290690275133491
+      }
+    }
+  },
+  {
+    "block": 12,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005402,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9451521440588969
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9466900435024563
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9497029027567513
+      },
+      "o_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9192086769678484
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9445214365042892
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9458259133731618
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.927994842956714
+      }
+    }
+  },
+  {
+    "block": 13,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9441218988122575
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9431296636488209
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9484911768401778
+      },
+      "o_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.919598125262728
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9517682927663252
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9533234924829307
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9293666807543329
+      }
+    }
+  },
+  {
+    "block": 14,
+    "prune": {
+      "q_proj": {
+        "zeros": 1947379,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9303694863711687
+      },
+      "k_proj": {
+        "zeros": 324563,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9314740127494509
+      },
+      "v_proj": {
+        "zeros": 324563,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9386991123449069
+      },
+      "o_proj": {
+        "zeros": 1947379,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9137034958269551
+      },
+      "gate_proj": {
+        "zeros": 11359710,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.946821265683719
+      },
+      "up_proj": {
+        "zeros": 11359710,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9487042362877222
+      },
+      "down_proj": {
+        "zeros": 11359710,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9194458309235007
+      }
+    }
+  },
+  {
+    "block": 15,
+    "prune": {
+      "q_proj": {
+        "zeros": 1980646,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9397736899981117
+      },
+      "k_proj": {
+        "zeros": 330108,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.938241424018806
+      },
+      "v_proj": {
+        "zeros": 330108,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9524276903316491
+      },
+      "o_proj": {
+        "zeros": 1980646,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9164686672933983
+      },
+      "gate_proj": {
+        "zeros": 11553772,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.944612980072655
+      },
+      "up_proj": {
+        "zeros": 11553772,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9456780867754704
+      },
+      "down_proj": {
+        "zeros": 11553772,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9230105977511067
+      }
+    }
+  },
+  {
+    "block": 16,
+    "prune": {
+      "q_proj": {
+        "zeros": 1759340,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9240385599145134
+      },
+      "k_proj": {
+        "zeros": 293223,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9230653802737165
+      },
+      "v_proj": {
+        "zeros": 293223,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9262915937699294
+      },
+      "o_proj": {
+        "zeros": 1759340,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8904100401286846
+      },
+      "gate_proj": {
+        "zeros": 10262815,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9338871449987163
+      },
+      "up_proj": {
+        "zeros": 10262815,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9342436748591882
+      },
+      "down_proj": {
+        "zeros": 10262815,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9021184733428401
+      }
+    }
+  },
+  {
+    "block": 17,
+    "prune": {
+      "q_proj": {
+        "zeros": 1760062,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9273247192428449
+      },
+      "k_proj": {
+        "zeros": 293344,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9287662266826661
+      },
+      "v_proj": {
+        "zeros": 293344,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9351034962365005
+      },
+      "o_proj": {
+        "zeros": 1760062,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9053101538468531
+      },
+      "gate_proj": {
+        "zeros": 10267029,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9272559763881061
+      },
+      "up_proj": {
+        "zeros": 10267029,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9273809395103491
+      },
+      "down_proj": {
+        "zeros": 10267029,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8927299221615134
+      }
+    }
+  },
+  {
+    "block": 18,
+    "prune": {
+      "q_proj": {
+        "zeros": 1793248,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9219115259016042
+      },
+      "k_proj": {
+        "zeros": 298875,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9227268925135926
+      },
+      "v_proj": {
+        "zeros": 298875,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9228674194897533
+      },
+      "o_proj": {
+        "zeros": 1793248,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8940453300380092
+      },
+      "gate_proj": {
+        "zeros": 10460612,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9343447591785261
+      },
+      "up_proj": {
+        "zeros": 10460612,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.934389211644596
+      },
+      "down_proj": {
+        "zeros": 10460612,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.895167319082287
+      }
+    }
+  },
+  {
+    "block": 19,
+    "prune": {
+      "q_proj": {
+        "zeros": 1623748,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9160497811236719
+      },
+      "k_proj": {
+        "zeros": 270625,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.917066050808314
+      },
+      "v_proj": {
+        "zeros": 270625,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9214706697459585
+      },
+      "o_proj": {
+        "zeros": 1623748,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8872719165781883
+      },
+      "gate_proj": {
+        "zeros": 9471865,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9251220324614001
+      },
+      "up_proj": {
+        "zeros": 9471865,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.924061312106961
+      },
+      "down_proj": {
+        "zeros": 9471865,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8800804276665684
+      }
+    }
+  },
+  {
+    "block": 20,
+    "prune": {
+      "q_proj": {
+        "zeros": 1801598,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9105333154233075
+      },
+      "k_proj": {
+        "zeros": 300266,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9115684093437152
+      },
+      "v_proj": {
+        "zeros": 300266,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9224154582936464
+      },
+      "o_proj": {
+        "zeros": 1801598,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9058574665380401
+      },
+      "gate_proj": {
+        "zeros": 10509322,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9298518972013609
+      },
+      "up_proj": {
+        "zeros": 10509322,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.928932142339915
+      },
+      "down_proj": {
+        "zeros": 10509322,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.906222780118451
+      }
+    }
+  },
+  {
+    "block": 21,
+    "prune": {
+      "q_proj": {
+        "zeros": 1843365,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9096917864882972
+      },
+      "k_proj": {
+        "zeros": 307227,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9110104255159865
+      },
+      "v_proj": {
+        "zeros": 307227,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9167651280649162
+      },
+      "o_proj": {
+        "zeros": 1843365,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9056372449297887
+      },
+      "gate_proj": {
+        "zeros": 10752960,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9259372303068178
+      },
+      "up_proj": {
+        "zeros": 10752960,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9250225054310627
+      },
+      "down_proj": {
+        "zeros": 10752960,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9028477740082731
+      }
+    }
+  },
+  {
+    "block": 22,
+    "prune": {
+      "q_proj": {
+        "zeros": 1815179,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8950290852858037
+      },
+      "k_proj": {
+        "zeros": 302530,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8969193137870625
+      },
+      "v_proj": {
+        "zeros": 302530,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.905602750140482
+      },
+      "o_proj": {
+        "zeros": 1815179,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9130812994200572
+      },
+      "gate_proj": {
+        "zeros": 10588542,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.922771331501542
+      },
+      "up_proj": {
+        "zeros": 10588542,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9216724077781436
+      },
+      "down_proj": {
+        "zeros": 10588542,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8889218175646846
+      }
+    }
+  },
+  {
+    "block": 23,
+    "prune": {
+      "q_proj": {
+        "zeros": 1918271,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8969806664438966
+      },
+      "k_proj": {
+        "zeros": 319712,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8979331398258432
+      },
+      "v_proj": {
+        "zeros": 319712,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9086052447202482
+      },
+      "o_proj": {
+        "zeros": 1918271,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9314950807263416
+      },
+      "gate_proj": {
+        "zeros": 11189913,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9322205632876681
+      },
+      "up_proj": {
+        "zeros": 11189913,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.931698396582708
+      },
+      "down_proj": {
+        "zeros": 11189913,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9116170072099756
+      }
+    }
+  },
+  {
+    "block": 24,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9026000286227044
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9036064553576237
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9258663092324539
+      },
+      "o_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9240805205542433
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9409115574940914
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.940446014831714
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9331253009016106
+      }
+    }
+  },
+  {
+    "block": 25,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.893872597051662
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8950046973078741
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9083636015486156
+      },
+      "o_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.946524909481944
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.936378286666229
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9360302836955094
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.929618258436187
+      }
+    }
+  },
+  {
+    "block": 26,
+    "prune": {
+      "q_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8852434001977659
+      },
+      "k_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8900949634088693
+      },
+      "v_proj": {
+        "zeros": 334234,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.9040133559123249
+      },
+      "o_proj": {
+        "zeros": 2005401,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9434527059675347
+      },
+      "gate_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9349320783000701
+      },
+      "up_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9347734210871849
+      },
+      "down_proj": {
+        "zeros": 11698176,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9201595188856793
+      }
+    }
+  },
+  {
+    "block": 27,
+    "prune": {
+      "q_proj": {
+        "zeros": 1481051,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.8064469083103822
+      },
+      "k_proj": {
+        "zeros": 246842,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8192041872938965
+      },
+      "v_proj": {
+        "zeros": 246842,
+        "numel": 393216,
+        "mag_wanda_overlap": 0.8393344730637412
+      },
+      "o_proj": {
+        "zeros": 1481051,
+        "numel": 2359296,
+        "mag_wanda_overlap": 0.9108281889009899
+      },
+      "gate_proj": {
+        "zeros": 8639467,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.9018976517880096
+      },
+      "up_proj": {
+        "zeros": 8639467,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.899705849909491
+      },
+      "down_proj": {
+        "zeros": 8639467,
+        "numel": 13762560,
+        "mag_wanda_overlap": 0.8312906340171217
+      }
+    }
+  }
+]

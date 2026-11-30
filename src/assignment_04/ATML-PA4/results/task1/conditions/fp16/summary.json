@@ -1,0 +1,115 @@
+{
+  "condition": "fp16",
+  "spec": {
+    "kind": "fp16"
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "dtype": "torch.float16",
+    "attn_implementation": "sdpa",
+    "n_params": 1543714304,
+    "n_params_unique": 1543714304
+  },
+  "ties": {
+    "tie_word_embeddings": true,
+    "lm_head_shares_embedding_storage": true
+  },
+  "n_eligible_matrices": 196,
+  "n_eligible_weights": 1310195712,
+  "compress_wall_s": 0.0035649380000108977,
+  "compress_peak": {
+    "peak_allocated_mb": 2944.40185546875,
+    "peak_reserved_mb": 2964.0
+  },
+  "storage": {
+    "format": "dense FP16",
+    "eligible_bytes": 2620391424,
+    "non_eligible_bytes": 467037184,
+    "total_bytes": 3087428608,
+    "bits_per_eligible_weight": 16.0
+  },
+  "quality": {
+    "wikitext2_test": {
+      "N": 50000,
+      "mean_nll": 2.779268578262329,
+      "ppl": 16.107235456324013,
+      "n_windows": 437
+    },
+    "c4_validation": {
+      "N": 50000,
+      "mean_nll": 2.7055505017089843,
+      "ppl": 14.962551333805516,
+      "n_windows": 177
+    },
+    "hellaswag": {
+      "acc": 0.5045,
+      "acc_norm": 0.6945,
+      "n": 2000,
+      "subset": "full_2000"
+    }
+  },
+  "hellaswag_format": {
+    "source": "lm-evaluation-harness `hellaswag` (v1.0) replicated: query = preprocess(activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize()); choice = preprocess(ending); continuation = ' ' + choice; acc_norm divides log-likelihood by len(choice) in characters",
+    "zero_shot": true
+  },
+  "resources": {
+    "batch_size": 1,
+    "dtype": "torch.float16",
+    "kernel": "dense FP16 (torch SDPA)",
+    "prefill_512": {
+      "unit": "ms",
+      "reps": 5,
+      "warmup": 2,
+      "mean": 87.4337212000114,
+      "median": 87.13705400003846,
+      "std": 0.9250266254965788,
+      "min": 86.79190800000924,
+      "times": [
+        87.1371,
+        87.1817,
+        89.0659,
+        86.992,
+        86.7919
+      ],
+      "peak_allocated_mb": 2986.28466796875,
+      "peak_reserved_mb": 3006.0
+    },
+    "prefill_2048": {
+      "unit": "ms",
+      "reps": 5,
+      "warmup": 2,
+      "mean": 372.1512510000139,
+      "median": 371.94963700000017,
+      "std": 1.713364747929192,
+      "min": 369.760776000021,
+      "times": [
+        373.6221,
+        373.9759,
+        371.9496,
+        371.4479,
+        369.7608
+      ],
+      "peak_allocated_mb": 3087.55810546875,
+      "peak_reserved_mb": 3110.0
+    },
+    "decode_64": {
+      "unit": "ms (decode only, prefill excluded)",
+      "reps": 5,
+      "warmup": 2,
+      "prompt_tokens": 512,
+      "mean": 2313.7252050000143,
+      "std": 14.794161147834847,
+      "ms_per_token": 36.15195632812522,
+      "times": [
+        2321.4,
+        2327.374,
+        2309.399,
+        2289.944,
+        2320.509
+      ],
+      "peak_allocated_mb": 3014.791015625,
+      "peak_reserved_mb": 3042.0
+    }
+  }
+}

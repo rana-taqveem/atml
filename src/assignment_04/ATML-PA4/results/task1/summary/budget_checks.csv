@@ -1,0 +1,17 @@
+condition,check,target_sparsity,target_zeros,achieved_zeros,achieved_sparsity,abs_diff_weights,ok,rel_hidden_err,max_abs_hidden_err,nll_before,nll_after,n_seqs,q3_total_bytes,q2_total_bytes,q3_eligible_bytes,knapsack_budget_eligible
+p1_s25,eligible zeros vs target,0.25,327548928.0,327548928.0,0.25,0.0,True,,,,,,,,,
+p1_s50,eligible zeros vs target,0.5,655097856.0,655097856.0,0.5,0.0,True,,,,,,,,,
+p1_s75,eligible zeros vs target,0.75,982646784.0,982646784.0,0.75,0.0,True,,,,,,,,,
+p2_24_s50,eligible zeros vs target,0.5,655097856.0,655097856.0,0.5,0.0,True,,,,,,,,,
+p2_s25,eligible zeros vs target,0.25,327548928.0,327548928.0,0.25,0.0,True,,,,,,,,,
+p2_s50,eligible zeros vs target,0.5,655097856.0,655097856.0,0.5,0.0,True,,,,,,,,,
+p2_s75,eligible zeros vs target,0.75,982646784.0,982646784.0,0.75,0.0,True,,,,,,,,,
+p3_s50,eligible zeros vs target,0.5,655097856.0,655097856.0,0.5,0.0,True,,,,,,,,,
+p3_s75,eligible zeros vs target,0.75,982646784.0,982646784.0,0.75,0.0,True,,,,,,,,,
+q2_b3,AWQ FP rescaling preserves outputs (before rounding),,,,,,,0.0011703281197696924,0.875,2.539132553165613,2.5389946440340534,8.0,,,,
+q2_b4,AWQ FP rescaling preserves outputs (before rounding),,,,,,,0.001177726429887116,1.1875,2.539132553165613,2.539003464962224,8.0,,,,
+q2_b8,AWQ FP rescaling preserves outputs (before rounding),,,,,,,0.001197703299112618,1.0078125,2.539132553165613,2.539005426457406,8.0,,,,
+q3_int3,total packed bytes <= Q2-INT3,,,,,,True,,,,,,982756864.0,982756864.0,515633664.0,515633664.0
+q3_int3,AWQ FP rescaling preserves outputs (before rounding),,,,,,,0.0011703281197696924,0.875,2.539132553165613,2.5389946440340534,8.0,,,,
+q3_int4,total packed bytes <= Q2-INT4,,,,,,True,,,,,,1147810816.0,1147810816.0,680687616.0,680687616.0
+q3_int4,AWQ FP rescaling preserves outputs (before rounding),,,,,,,0.001177726429887116,1.1875,2.539132553165613,2.539003464962224,8.0,,,,

@@ -1,0 +1,13 @@
+{
+  "seconds": 191.99701309204102,
+  "banks": [
+    "teacher",
+    "original_draft",
+    "exact_spec_original_gamma4",
+    "student_off_s6304",
+    "student_off_s6305",
+    "student_on_s6304",
+    "student_on_s6305"
+  ],
+  "n_rows": 119530
+}

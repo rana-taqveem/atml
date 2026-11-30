@@ -1,0 +1,17 @@
+impl,dtype,256,512,1024,2048,4096,8192
+dense,fp16,ok,ok,ok,ok,ok,ok
+dense,fp32,ok,ok,ok,ok,ok,ok
+sdpa_cudnn,fp16,ok,ok,ok,ok,ok,ok
+sdpa_cudnn,fp32,unsupported,unsupported,unsupported,unsupported,unsupported,unsupported
+sdpa_default,fp16,ok,ok,ok,ok,ok,ok
+sdpa_default,fp32,ok,ok,ok,ok,ok,ok
+sdpa_efficient,fp16,ok,ok,ok,ok,ok,ok
+sdpa_efficient,fp32,ok,ok,ok,ok,ok,ok
+sdpa_flash,fp16,ok,ok,ok,ok,ok,ok
+sdpa_flash,fp32,unsupported,unsupported,unsupported,unsupported,unsupported,unsupported
+sdpa_math,fp16,ok,ok,ok,ok,ok,ok
+sdpa_math,fp32,ok,ok,ok,ok,ok,ok
+tiled_autograd,fp16,ok,ok,ok,ok,ok,ok
+tiled_autograd,fp32,ok,ok,ok,ok,ok,ok
+tiled_recompute,fp16,ok,ok,ok,ok,ok,ok
+tiled_recompute,fp32,ok,ok,ok,ok,ok,ok

@@ -1,0 +1,12 @@
+inherit: task2.yaml
+results_root: results_smoke/task2
+ops: {lengths: [256, 1024], reps: 2, warmup: 1}
+mqar:
+  seeds: [6304]
+  updates: 300
+  eval_at: [100, 300]
+  runs: [[dense, 4, mixed], [window, 4, near], [linear, 4, mixed], [local_dilated, 4, mixed], [hybrid, 16, mixed]]
+  sweep_T: [256, 1024]
+  sweep_reps: 2
+  b3_prediction_file: configs/task2_smoke.yaml   # smoke only: no real prediction gate
+kv: {n_prompts: 4, n_validate: 2, bench_reps: 2, bench_warmup: 1}

@@ -1,0 +1,7 @@
+{
+  "bank": "student_off_s6304",
+  "n_records": 3334,
+  "n_prompts": 120,
+  "seconds": 316.6037669181824,
+  "procedure": "Prefix banks for the Task 3 distribution analysis.\n\nThe course script `setup_data.py --prefix-banks` passes `generator=` to `model.generate`, which\ntransformers 4.57.1 rejects (\"model_kwargs are not used: ['generator']\"). We therefore re-implement the\nsame procedure with an explicit sampling loop: same 120 prompts and IDs, same chat template, 192-token\ncap, temperature 1, top-p 1, no top-k, per-prompt CUDA generator seeded 6304 + 10007 j (+123 for the\noriginal draft), and the same position RNG `random.Random(f'PA4-banks-v1:6304:{pid}:{bank}')` with bins\n[1,16]x8, [17,32]x8, [33,64]x16, [65,192]x16. The same code generates\n\n  teacher                     target policy (consistency control)\n  original_draft              original 0.5B student\n  exact_spec_original_gamma4  our exact speculative sampler, original draft, gamma 4 (consistency control)\n  student_<method>_s<seed>    each trained student's own policy (merged checkpoint named in the record)\n"
+}

@@ -1,0 +1,526 @@
+{
+  "isolated_costs": [
+    {
+      "prompt_len": 64,
+      "target_step_ms": 31.580794999172213,
+      "draft_step_ms": 26.893519499935792,
+      "verify_g2_ms": 38.41850500066357,
+      "c": 0.8515782930936576,
+      "v_g2": 1.2165148154652405,
+      "verify_g4_ms": 38.73788849978155,
+      "v_g4": 1.226628034563314
+    },
+    {
+      "prompt_len": 256,
+      "target_step_ms": 31.967720499778807,
+      "draft_step_ms": 26.469607500075654,
+      "verify_g2_ms": 39.04549299932114,
+      "c": 0.8280104770141119,
+      "v_g2": 1.2214037281635801,
+      "verify_g4_ms": 40.07762499986711,
+      "v_g4": 1.2536904218786704
+    },
+    {
+      "prompt_len": 512,
+      "target_step_ms": 31.77096099989285,
+      "draft_step_ms": 26.858250500481518,
+      "verify_g2_ms": 38.04743000000599,
+      "c": 0.8453710449794736,
+      "v_g2": 1.1975536402608127,
+      "verify_g4_ms": 38.21253350088227,
+      "v_g4": 1.202750319734148
+    }
+  ],
+  "unmerged_vs_merged": [
+    {
+      "prompt_id": "GSM8K-0000",
+      "mode": "merged",
+      "wall_ms": 2808.866183000646,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0000",
+      "mode": "unmerged",
+      "wall_ms": 4227.438365998751,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0001",
+      "mode": "merged",
+      "wall_ms": 2753.2571499996266,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0001",
+      "mode": "unmerged",
+      "wall_ms": 3989.0546610004094,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0002",
+      "mode": "merged",
+      "wall_ms": 2591.826317999221,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0002",
+      "mode": "unmerged",
+      "wall_ms": 3914.814549001676,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0003",
+      "mode": "merged",
+      "wall_ms": 2233.943122999335,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 52
+    },
+    {
+      "prompt_id": "GSM8K-0003",
+      "mode": "unmerged",
+      "wall_ms": 3263.344855999094,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 52
+    },
+    {
+      "prompt_id": "GSM8K-0004",
+      "mode": "merged",
+      "wall_ms": 2497.1001770009025,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0004",
+      "mode": "unmerged",
+      "wall_ms": 3769.022046999453,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0005",
+      "mode": "merged",
+      "wall_ms": 2277.0396810010425,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0005",
+      "mode": "unmerged",
+      "wall_ms": 3267.4826520014904,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0006",
+      "mode": "merged",
+      "wall_ms": 2448.0768220000755,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 52
+    },
+    {
+      "prompt_id": "GSM8K-0006",
+      "mode": "unmerged",
+      "wall_ms": 3649.731064999287,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 52
+    },
+    {
+      "prompt_id": "GSM8K-0007",
+      "mode": "merged",
+      "wall_ms": 2701.71790600034,
+      "tokens": 64,
+      "accepted": 45,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0007",
+      "mode": "unmerged",
+      "wall_ms": 3922.197421999954,
+      "tokens": 64,
+      "accepted": 45,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0008",
+      "mode": "merged",
+      "wall_ms": 2687.4427549992106,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0008",
+      "mode": "unmerged",
+      "wall_ms": 4238.256742999511,
+      "tokens": 64,
+      "accepted": 45,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0009",
+      "mode": "merged",
+      "wall_ms": 3024.801726000078,
+      "tokens": 64,
+      "accepted": 44,
+      "examined": 55
+    },
+    {
+      "prompt_id": "GSM8K-0009",
+      "mode": "unmerged",
+      "wall_ms": 4392.4493909999,
+      "tokens": 64,
+      "accepted": 44,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0010",
+      "mode": "merged",
+      "wall_ms": 2456.5053269998316,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0010",
+      "mode": "unmerged",
+      "wall_ms": 3460.57317299892,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0011",
+      "mode": "merged",
+      "wall_ms": 2289.2360009991535,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0011",
+      "mode": "unmerged",
+      "wall_ms": 3372.1609660005925,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0012",
+      "mode": "merged",
+      "wall_ms": 2690.1903910002147,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0012",
+      "mode": "unmerged",
+      "wall_ms": 3854.532373999973,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0013",
+      "mode": "merged",
+      "wall_ms": 2198.9328609997756,
+      "tokens": 64,
+      "accepted": 50,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0013",
+      "mode": "unmerged",
+      "wall_ms": 3257.6803299998573,
+      "tokens": 64,
+      "accepted": 50,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0014",
+      "mode": "merged",
+      "wall_ms": 3281.734607000544,
+      "tokens": 64,
+      "accepted": 43,
+      "examined": 57
+    },
+    {
+      "prompt_id": "GSM8K-0014",
+      "mode": "unmerged",
+      "wall_ms": 4741.131533000953,
+      "tokens": 64,
+      "accepted": 43,
+      "examined": 57
+    },
+    {
+      "prompt_id": "GSM8K-0015",
+      "mode": "merged",
+      "wall_ms": 2464.346595999814,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0015",
+      "mode": "unmerged",
+      "wall_ms": 3707.649110001512,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0016",
+      "mode": "merged",
+      "wall_ms": 2384.265916000004,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0016",
+      "mode": "unmerged",
+      "wall_ms": 3096.6642719995434,
+      "tokens": 64,
+      "accepted": 50,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0017",
+      "mode": "merged",
+      "wall_ms": 2783.6049880006613,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0017",
+      "mode": "unmerged",
+      "wall_ms": 4225.40792899963,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0018",
+      "mode": "merged",
+      "wall_ms": 2833.3249089992023,
+      "tokens": 64,
+      "accepted": 45,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0018",
+      "mode": "unmerged",
+      "wall_ms": 4142.245057999389,
+      "tokens": 64,
+      "accepted": 45,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0019",
+      "mode": "merged",
+      "wall_ms": 2467.316956999639,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0019",
+      "mode": "unmerged",
+      "wall_ms": 3554.437005001091,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0020",
+      "mode": "merged",
+      "wall_ms": 2585.5671289991733,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0020",
+      "mode": "unmerged",
+      "wall_ms": 3759.36495499991,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0021",
+      "mode": "merged",
+      "wall_ms": 2473.129695999887,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0021",
+      "mode": "unmerged",
+      "wall_ms": 3583.1645269990986,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0022",
+      "mode": "merged",
+      "wall_ms": 2386.500206999699,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0022",
+      "mode": "unmerged",
+      "wall_ms": 3484.552845999133,
+      "tokens": 64,
+      "accepted": 48,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0023",
+      "mode": "merged",
+      "wall_ms": 2811.579888999404,
+      "tokens": 64,
+      "accepted": 46,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0023",
+      "mode": "unmerged",
+      "wall_ms": 3369.125855000675,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0024",
+      "mode": "merged",
+      "wall_ms": 2957.5228480007354,
+      "tokens": 64,
+      "accepted": 44,
+      "examined": 56
+    },
+    {
+      "prompt_id": "GSM8K-0024",
+      "mode": "unmerged",
+      "wall_ms": 4780.623417998868,
+      "tokens": 64,
+      "accepted": 43,
+      "examined": 58
+    },
+    {
+      "prompt_id": "GSM8K-0025",
+      "mode": "merged",
+      "wall_ms": 2991.237217998787,
+      "tokens": 64,
+      "accepted": 44,
+      "examined": 56
+    },
+    {
+      "prompt_id": "GSM8K-0025",
+      "mode": "unmerged",
+      "wall_ms": 4349.499527999797,
+      "tokens": 64,
+      "accepted": 44,
+      "examined": 56
+    },
+    {
+      "prompt_id": "GSM8K-0026",
+      "mode": "merged",
+      "wall_ms": 2518.1520599999203,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0026",
+      "mode": "unmerged",
+      "wall_ms": 3786.7169419987476,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 53
+    },
+    {
+      "prompt_id": "GSM8K-0027",
+      "mode": "merged",
+      "wall_ms": 2299.2646119982965,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0027",
+      "mode": "unmerged",
+      "wall_ms": 3335.71762199972,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0028",
+      "mode": "merged",
+      "wall_ms": 2555.1972250013932,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0028",
+      "mode": "unmerged",
+      "wall_ms": 3893.3785799999896,
+      "tokens": 64,
+      "accepted": 47,
+      "examined": 54
+    },
+    {
+      "prompt_id": "GSM8K-0029",
+      "mode": "merged",
+      "wall_ms": 2327.460896000048,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 52
+    },
+    {
+      "prompt_id": "GSM8K-0029",
+      "mode": "unmerged",
+      "wall_ms": 3407.263246999719,
+      "tokens": 64,
+      "accepted": 49,
+      "examined": 52
+    }
+  ],
+  "isolated_costs_unmerged": [
+    {
+      "prompt_len": 64,
+      "target_step_ms": 32.348578999517485,
+      "draft_step_ms": 45.49662450153846,
+      "verify_g4_ms": 40.74020800089784,
+      "c": 1.406448935584376,
+      "v_g4": 1.2594126005196558
+    }
+  ]
+}

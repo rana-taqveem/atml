@@ -1,0 +1,11 @@
+# torch comes from the Kaggle/Colab image (CUDA build) and is pinned to it by the notebooks.
+transformers==4.57.1
+huggingface_hub==0.36.2
+peft==0.17.1
+datasets>=3,<5
+accelerate>=1.0
+pyyaml
+numpy
+pandas>=2.2
+scipy
+matplotlib

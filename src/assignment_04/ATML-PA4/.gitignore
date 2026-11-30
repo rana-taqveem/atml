@@ -1,0 +1,36 @@
+# --- never pushed -------------------------------------------------------------
+# course data clone (re-cloned by the notebooks; generated files live in the HF run store)
+external/
+# local caches, MQAR training pools, tiny test models, CPU test results, smoke runs
+outputs/
+results_test/
+results_smoke/
+logs/
+# model checkpoints and weights (LoRA adapters, MQAR final.pt, AWQ scales): kept in the HF run store
+*.pt
+*.pth
+*.bin
+*.safetensors
+results/**/adapter/
+# result zips downloaded from Kaggle (unzip into results/ and report/figures/ instead)
+*.zip
+# Python / Jupyter / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv*/
+*.tmp
+*.tmp.npz
+# LaTeX build artifacts (report/ sources and main.pdf are kept)
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.synctex.gz
+report/*.fdb_latexmk
+report/*.fls
+
+# --- pushed: code, configs, docs, notebooks, tests, tools, README, requirements,
+#     results/ (tables, JSON/CSV/JSONL per-condition and per-example outputs), report/figures/

@@ -1,0 +1,18 @@
+{
+  "generation_seconds": 161.32044768333435,
+  "peak_allocated_mb": 5326.7216796875,
+  "peak_reserved_mb": 5408.0,
+  "stats": {
+    "math": {
+      "responses": 500,
+      "tokens": 90372,
+      "eos_rate": 0.23
+    },
+    "short": {
+      "responses": 900,
+      "tokens": 13121,
+      "eos_rate": 0.7877777777777778
+    }
+  },
+  "short_rounds": 3
+}

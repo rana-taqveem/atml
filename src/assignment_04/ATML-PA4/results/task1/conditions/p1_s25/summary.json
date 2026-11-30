@@ -1,0 +1,133 @@
+{
+  "condition": "p1_s25",
+  "spec": {
+    "kind": "p1",
+    "structure": "unstructured",
+    "sparsity": 0.25
+  },
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B",
+    "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "dtype": "torch.float16",
+    "attn_implementation": "sdpa",
+    "n_params": 1543714304,
+    "n_params_unique": 1543714304
+  },
+  "ties": {
+    "tie_word_embeddings": true,
+    "lm_head_shares_embedding_storage": true
+  },
+  "n_eligible_matrices": 196,
+  "n_eligible_weights": 1310195712,
+  "compress_wall_s": 37.493599405000055,
+  "compress_peak": {
+    "peak_allocated_mb": 4165.03466796875,
+    "peak_reserved_mb": 4328.0
+  },
+  "phase_seconds": {
+    "t_stats_s": 13.031412024999554,
+    "t_compress_s": 1.2943498590001923,
+    "t_output_s": 22.70127165199989
+  },
+  "sparsity_check": {
+    "target_sparsity": 0.25,
+    "target_zeros": 327548928,
+    "achieved_zeros": 327548928,
+    "achieved_sparsity": 0.25,
+    "abs_diff_weights": 0,
+    "ok": true
+  },
+  "storage": {
+    "format": "bitmask + FP16 nonzeros (1 mask bit/weight, 16 bits/nonzero, byte-padded per matrix)",
+    "eligible_bytes": 2129068032,
+    "non_eligible_bytes": 467037184,
+    "total_bytes": 2596105216,
+    "bits_per_eligible_weight": 13.0,
+    "nonzero": 982646784,
+    "eligible": 1310195712,
+    "sparsity": 0.25
+  },
+  "quality": {
+    "wikitext2_test": {
+      "N": 50000,
+      "mean_nll": 3.060126460342407,
+      "ppl": 21.330254422752983,
+      "n_windows": 437
+    },
+    "c4_validation": {
+      "N": 50000,
+      "mean_nll": 2.8895994395446776,
+      "ppl": 17.986103636572217,
+      "n_windows": 177
+    },
+    "hellaswag": {
+      "acc": 0.451171875,
+      "acc_norm": 0.587890625,
+      "n": 512,
+      "subset": "first_512"
+    }
+  },
+  "hellaswag_format": {
+    "source": "lm-evaluation-harness `hellaswag` (v1.0) replicated: query = preprocess(activity_label + ': ' + ctx_a + ' ' + ctx_b.capitalize()); choice = preprocess(ending); continuation = ' ' + choice; acc_norm divides log-likelihood by len(choice) in characters",
+    "zero_shot": true
+  },
+  "resources": {
+    "batch_size": 1,
+    "dtype": "torch.float16",
+    "kernel": "dense FP16 (torch SDPA)",
+    "prefill_512": {
+      "unit": "ms",
+      "reps": 5,
+      "warmup": 2,
+      "mean": 85.13448999999582,
+      "median": 85.08950999998888,
+      "std": 0.7350943000017637,
+      "min": 84.11379400001806,
+      "times": [
+        85.4009,
+        84.1138,
+        85.0895,
+        84.9311,
+        86.1371
+      ],
+      "peak_allocated_mb": 2986.28466796875,
+      "peak_reserved_mb": 3006.0
+    },
+    "prefill_2048": {
+      "unit": "ms",
+      "reps": 5,
+      "warmup": 2,
+      "mean": 358.4541672000114,
+      "median": 358.62586199993984,
+      "std": 1.5688646283759657,
+      "min": 356.2604060000467,
+      "times": [
+        358.6259,
+        359.0467,
+        360.5162,
+        356.2604,
+        357.8216
+      ],
+      "peak_allocated_mb": 3087.55810546875,
+      "peak_reserved_mb": 3110.0
+    },
+    "decode_64": {
+      "unit": "ms (decode only, prefill excluded)",
+      "reps": 5,
+      "warmup": 2,
+      "prompt_tokens": 512,
+      "mean": 2380.525008600057,
+      "std": 55.10682006120654,
+      "ms_per_token": 37.19570325937589,
+      "times": [
+        2392.062,
+        2467.706,
+        2319.928,
+        2364.181,
+        2358.747
+      ],
+      "peak_allocated_mb": 3014.791015625,
+      "peak_reserved_mb": 3024.0
+    }
+  }
+}

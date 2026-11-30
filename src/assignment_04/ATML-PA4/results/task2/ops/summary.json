@@ -1,0 +1,82 @@
+{
+  "backends": {
+    "fp32": {
+      "default_kernels": [
+        "aten::_efficient_attention_forward",
+        "aten::_scaled_dot_product_efficient_attention",
+        "aten::scaled_dot_product_attention",
+        "fmha_cutlassF_f32_aligned_64x64_rf_sm80(PyTorchMemEffAttention::AttentionKernel<float, cutlass::arch::Sm80, true, 64, 64, 64, true, true>::Params)"
+      ]
+    },
+    "fp16": {
+      "default_kernels": [
+        "aten::_flash_attention_forward",
+        "aten::_scaled_dot_product_flash_attention",
+        "aten::scaled_dot_product_attention",
+        "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<64, 128, 128, 4, false, false, cutlass::half_t, Flash_kernel_traits<64, 128, 128, 4, cutlass::half_t> >, false, true, false, false, true, true, false, false>(pytorch_flash::Flash_fwd_params)"
+      ]
+    }
+  },
+  "edge_cases": {
+    "causality_dense_max_abs_change_before_40": 0.0,
+    "extreme_dense_finite": true,
+    "extreme_dense_max_abs_vs_fp64": 0.0001236634697094896,
+    "causality_tiled_recompute_max_abs_change_before_40": 0.0,
+    "extreme_tiled_recompute_finite": true,
+    "extreme_tiled_recompute_max_abs_vs_fp64": 0.000123723074354265,
+    "causality_sdpa_default_max_abs_change_before_40": 0.0,
+    "extreme_sdpa_default_finite": true,
+    "extreme_sdpa_default_max_abs_vs_fp64": 8.569531098756578e-05,
+    "all_masked_row_dense_output": "zeros",
+    "all_masked_row_sdpa_output": "zeros",
+    "tile_8x8_max_abs_vs_dense": 2.980232238769531e-07,
+    "tile_16x32_max_abs_vs_dense": 3.5762786865234375e-07,
+    "tile_64x16_max_abs_vs_dense": 2.384185791015625e-07,
+    "tile_13x7_max_abs_vs_dense": 2.980232238769531e-07
+  },
+  "env": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "huggingface_hub": "0.36.2",
+    "peft": "0.17.1",
+    "datasets": "4.8.5",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "cuda_available": true,
+    "cuda": "13.0",
+    "device": "NVIDIA L4",
+    "capability": "8.9",
+    "cudnn": 92800,
+    "sdpa_flags": {
+      "flash": true,
+      "mem_efficient": true,
+      "math": true,
+      "cudnn": true
+    }
+  },
+  "config": {
+    "B": 2,
+    "H": 4,
+    "d": 64,
+    "lengths": [
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "dtypes": [
+      "fp32",
+      "fp16"
+    ],
+    "bq": 128,
+    "bk": 128,
+    "tiled_max_L": 8192,
+    "dense_ref_max_L": 8192,
+    "warmup": 3,
+    "reps": 10
+  }
+}

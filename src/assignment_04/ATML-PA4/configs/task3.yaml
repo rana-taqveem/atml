@@ -1,0 +1,35 @@
+# Task 3 - policy distillation and exact speculative decoding. Fixed before evaluation.
+seed: 6304
+results_root: results/task3
+sampler:
+  n_sequences: 100000
+  n_real_prompts: 3
+banks: {}
+distill:
+  seeds: [6304, 6305]
+  quota: {math: 30000, short: 10000}
+  tokens_per_update: 256
+  lr: 3.0e-4                 # constant (no schedule specified by the handout)
+  weight_decay: 0.01
+  clip: 1.0
+  lora_r: 8
+  lora_alpha: 16
+  pool_batch: 32
+  short_pool_tokens: 12000   # frozen short-form teacher pool >= 10k-token quota
+align:
+  banks: [teacher, original_draft, exact_spec_original_gamma4, student_off_s6304, student_off_s6305,
+          student_on_s6304, student_on_s6305]
+spec:
+  gammas: [2, 4]
+  reps: 2
+  max_new: 64
+  fixed64_prompts: 24
+  cost_prompt_lengths: [64, 256, 512]
+  cost_reps: 20
+  unmerged_draft: off_s6304
+  unmerged_prompts: 30
+quality:
+  reps: 2
+  cap_math: 512
+  cap_short: 32
+  batch: 30

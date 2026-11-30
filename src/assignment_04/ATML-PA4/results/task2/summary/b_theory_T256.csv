@@ -1,0 +1,6 @@
+arch,pairs_per_layer,positions_per_query_max,dense_pairs_per_layer,state_bytes,grows_with_T,note
+dense,131584,256,131584.0,524288,True,
+window,57472,64,131584.0,131072,False,
+local_dilated,45376,64,131584.0,324608,False,
+linear,0,256,,33792,False,"fixed-size state, no explicit pairs"
+hybrid,15392,32,,33280,False,2 window heads + 2 linear heads (state)

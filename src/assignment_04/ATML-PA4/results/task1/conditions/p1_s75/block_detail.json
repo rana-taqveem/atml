@@ -1,0 +1,926 @@
+[
+  {
+    "block": 0,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 1,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 2,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 3,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 4,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 5,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 6,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 7,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 8,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 9,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 10,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 11,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 12,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 13,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 14,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 15,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 16,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 17,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 18,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 19,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 20,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 21,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 22,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 23,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 24,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 25,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 26,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  },
+  {
+    "block": 27,
+    "prune": {
+      "q_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "k_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "v_proj": {
+        "zeros": 294912,
+        "numel": 393216
+      },
+      "o_proj": {
+        "zeros": 1769472,
+        "numel": 2359296
+      },
+      "gate_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "up_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      },
+      "down_proj": {
+        "zeros": 10321920,
+        "numel": 13762560
+      }
+    }
+  }
+]

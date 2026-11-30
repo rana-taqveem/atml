@@ -1,0 +1,28 @@
+# Task 1 - pruning and weight quantization of Qwen2.5-1.5B (base). Fixed before any evaluation.
+seed: 6304
+results_root: results/task1
+model: Qwen/Qwen2.5-1.5B
+calib_chunk: 8            # sequences per forward in the block-wise calibration engine
+eval_batch: 8             # perplexity windows / NLL batches
+hs_batch: 16              # HellaSwag (context, ending) pairs per batch
+sparsities: [0.25, 0.5, 0.75]
+bits: [8, 4, 3]
+hellaswag_subset: 512     # first 512 IDs of the 2,000-ID manifest (paired diagnostic subset)
+hellaswag_full: [fp16, p1_s50, p2_s50, p3_s50, q1_b4, q1_b3, q2_b4, q2_b3, q3_int4, q3_int3]
+p3:
+  targets: [0.5, 0.75]
+  measures: [probe, owl]          # sensitivity candidates (chosen on the 32-sequence dev set)
+  lambdas: [0.05, 0.1, 0.2, 0.3]  # allocation strength; lambda=0 (uniform) is evaluated as a control
+  s_min: 0.10
+  s_max: 0.85
+  owl_M: 5.0
+q3:
+  bits: [2, 3, 4, 8]
+  budgets: [4, 3]                 # Q2 uniform-INT4 and uniform-INT3 packed-byte budgets
+  measures: [probe, proxy]
+resources:
+  prefill_lens: [512, 2048]
+  decode_tokens: 64
+  decode_prompt: 512
+  warmup: 2
+  reps: 5

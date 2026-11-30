@@ -1,0 +1,5 @@
+method,end,middle,start
+evict_question_aware,1.0,1.0,1.0
+evict_sink_recent,1.0,0.0,0.0
+full_fp16,1.0,1.0,1.0
+hybrid_fp16_int2,1.0,0.9814814814814814,1.0

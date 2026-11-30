@@ -1,0 +1,30 @@
+[
+  {
+    "draft": "off_s6304",
+    "max_abs_logit_diff": 0.3125,
+    "max_kl": 0.0005892366170883179,
+    "merge_seconds": 2.1602253913879395,
+    "n_prompts": 8
+  },
+  {
+    "draft": "off_s6305",
+    "max_abs_logit_diff": 0.6953125,
+    "max_kl": 0.002684563398361206,
+    "merge_seconds": 0.996453046798706,
+    "n_prompts": 8
+  },
+  {
+    "draft": "on_s6304",
+    "max_abs_logit_diff": 0.263671875,
+    "max_kl": 0.0011135510867461562,
+    "merge_seconds": 1.0023586750030518,
+    "n_prompts": 8
+  },
+  {
+    "draft": "on_s6305",
+    "max_abs_logit_diff": 0.419921875,
+    "max_kl": 0.0022229477763175964,
+    "merge_seconds": 0.9992251396179199,
+    "n_prompts": 8
+  }
+]

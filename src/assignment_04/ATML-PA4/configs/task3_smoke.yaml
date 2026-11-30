@@ -1,0 +1,7 @@
+inherit: task3.yaml
+results_root: results_smoke/task3
+sampler: {n_sequences: 5000, n_real_prompts: 1}
+banks: {n_prompts: 4}
+distill: {quota: {math: 600, short: 200}, limit_pool_prompts: 16, short_pool_tokens: 200}
+spec: {n_prompts: 4, reps: 1, fixed64_prompts: 2, cost_prompt_lengths: [64], cost_reps: 3, unmerged_prompts: 2}
+quality: {n_prompts: 120, reps: 1, cap_math: 64}

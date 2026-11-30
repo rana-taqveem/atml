@@ -1,0 +1,6 @@
+# Smoke run on Kaggle: real model, tiny data, separate results root (never mixed with full results).
+inherit: task1.yaml
+results_root: results_smoke/task1
+limits: {n_calib: 16, n_dev: 8, n_windows: 6, n_hellaswag_full: 24, n_hellaswag_subset: 12}
+p3: {lambdas: [0.1]}
+resources: {warmup: 1, reps: 2}

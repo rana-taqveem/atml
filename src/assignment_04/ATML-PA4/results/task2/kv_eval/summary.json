@@ -1,0 +1,24 @@
+{
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "torch.float16",
+    "attn_implementation": "sdpa",
+    "n_params": 1543714304,
+    "n_params_unique": 1543714304
+  },
+  "geometry": {
+    "n_layers": 28,
+    "n_kv": 2,
+    "d": 128
+  },
+  "methods": [
+    "full_fp16",
+    "evict_sink_recent",
+    "evict_question_aware",
+    "int4_token",
+    "int4_channel_k",
+    "hybrid_fp16_int2"
+  ],
+  "n_prompts": 180
+}
