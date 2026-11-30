@@ -800,9 +800,74 @@ def task2_tables():
           ["results/task2/summary/c_bench.csv"], ["MiB and ms 2 decimals; peak MiB 1 decimal"])
 
 
+# ----------------------------------------------------------------------------- compact main-body tables
+def key_tables():
+    """Compact headline tables for the main body (subsets of t1_quality, t2_kv and t3_spec; same sources)."""
+    # Task 1: all P/Q conditions, pruning and quantization side by side
+    Q = pd.read_csv(S1 / "quality_table.csv").set_index("condition").reindex(T1_ORDER)
+
+    def cells(c):
+        if c is None:
+            return [""] * 5
+        r = Q.loc[c]
+        mark = "$^{\\ast}$" if int(r.hs_n) < 2000 else ""
+        return [t1_name(c), f(r.storage_total_bytes / 2 ** 20, 1), ppl(r.wikitext2_test_ppl), ppl(r.c4_validation_ppl),
+                sf(r.hs_acc_norm_paired_dpp_vs_fp16, 2) + mark]
+
+    P = [c for c in T1_ORDER if c.startswith("p")]
+    Qc = [c for c in T1_ORDER if c.startswith("q")]
+    Qc += [None] * (len(P) - len(Qc))
+    r0 = Q.loc["fp16"]
+    rows = ["\\multicolumn{11}{@{}l}{FP16: " + f(r0.storage_total_bytes / 2 ** 20, 1) + " MiB, WikiText-2 PPL "
+            + ppl(r0.wikitext2_test_ppl) + ", C4 PPL " + ppl(r0.c4_validation_ppl) + ", HellaSwag acc\\textsubscript{norm} "
+            + pct(r0.hs_acc_norm) + "\\%} \\\\", "\\midrule"]
+    rows += [cells(p) + [""] + cells(q) for p, q in zip(P, Qc)]
+    one = "Cond. & MiB & WT2 & C4 & $\\Delta$HS"
+    hdr = [one + " & & " + one + " \\\\"]
+    n_w, n_c = int(r0.wikitext2_test_N), int(r0.c4_validation_N)
+    write(TAB / "task1/t1_key.tex",
+          tabular("@{}l r r r r c l r r r r@{}", hdr, rows, pre=SMALL,
+                  post=[note(f"WT2/C4: perplexity on {n_w:,}/{n_c:,} scored tokens. $\\Delta$HS: paired change in "
+                             "HellaSwag acc\\textsubscript{norm} vs FP16 (pp) on 2,000 examples; "
+                             "$^{\\ast}$ first 512 examples.")]),
+          ["results/task1/summary/quality_table.csv"], ["subset of t1_quality (all conditions, fewer columns)"])
+
+    # Task 2: matched INT4-budget KV fidelity
+    m = pd.read_csv(S2 / "c_matched_budget_table.csv").set_index("method")
+    rows = []
+    for k in T2_METH:
+        r = m.loc[k]
+        ev = "--" if _nan(r.evidence_retained) else pct(r.evidence_retained)
+        rows.append([T2_METH_TEX[k].lstrip("- "), pct(r.exact_match), f"{r.answer_nll_mean:.6f}",
+                     f"{r.post_prefill_kl:.4f}", ev, pct(r.fraction_fp16_bytes)])
+    hdr = ["Method & EM (\\%) & Answer NLL & KL & Evid.\\ (\\%) & Bytes (\\%) \\\\"]
+    write(TAB / "task2/t2_key.tex", tabular("@{}l r r r r r@{}", hdr, rows, pre=SMALL),
+          ["results/task2/summary/c_matched_budget_table.csv"], ["subset of t2_kv (fewer columns)"])
+
+    # Task 3: speculative decoding, gamma 2 and 4 side by side
+    ss = pd.read_csv(S3 / "spec_summary.csv")
+    sb = pd.read_csv(S3 / "spec_bootstrap.csv")
+
+    def spec(d, g):
+        r = ss[(ss.draft == d) & (ss.gamma == g)].iloc[0]
+        b = sb[(sb.gamma == g) & (sb.draft == d) & (sb.metric == "spec tokens/s")]
+        dtp = "--" if b.empty else cis(b.iloc[0]["diff"], b.iloc[0].lo, b.iloc[0].hi, 2)
+        return [pct(r.accepted_over_proposed), f(r.target_passes_per_token, 3), f(r.spec_tok_per_s, 2), dtp]
+
+    rows = [[DRAFT_TEX[d]] + spec(d, 2) + [""] + spec(d, 4) for d in DRAFTS]
+    hdr = ["& \\multicolumn{4}{c}{$\\gamma=2$} & & \\multicolumn{4}{c}{$\\gamma=4$} \\\\",
+           "\\cmidrule(lr){2-5}\\cmidrule(lr){7-10}",
+           "Draft & Acc./prop. & Tgt/tok & Tok/s & $\\Delta$ tok/s & & Acc./prop. & Tgt/tok & Tok/s & $\\Delta$ tok/s \\\\"]
+    write(TAB / "task3/t3_key.tex", tabular("@{}l rrrr c rrrr@{}", hdr, rows, pre=SMALL,
+          post=[note("Acc./prop.: accepted/proposed (\\%); Tgt/tok: target passes per output token; Tok/s: speculative "
+                     "tokens/s; $\\Delta$ tok/s: paired bootstrap 95\\% CI vs original over 120 prompts.")]),
+          ["results/task3/summary/spec_summary.csv", "results/task3/summary/spec_bootstrap.csv"],
+          ["subset of t3_spec (fewer columns)"])
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", choices=["task1", "task2", "task3"])
+    ap.add_argument("--only", choices=["task1", "task2", "task3", "key"])
     ap.add_argument("--no-figures", action="store_true")
     a = ap.parse_args()
     if a.only in (None, "task1"):
@@ -815,6 +880,8 @@ def main():
         task3_tables()
         if not a.no_figures:
             task3_figures()
+    if a.only in (None, "key"):
+        key_tables()
 
 
 if __name__ == "__main__":
